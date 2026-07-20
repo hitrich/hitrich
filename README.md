@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Murad Malachiev — AI systems designed to ship" src="./assets/banner-dark.svg" width="100%">
-</picture>
+<img alt="Murad Malachiev — AI systems designed to ship" src="./assets/profile-banner.png" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/malachiyev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
