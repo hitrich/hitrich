@@ -34,16 +34,32 @@ I work where **intelligence, engineering, and interaction** meet—taking produc
 
 ## Tools I reach for
 
+<p><sub><strong>AI &amp; MACHINE LEARNING</strong></sub></p>
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-101828?style=flat-square&logo=python&logoColor=FFD43B">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-101828?style=flat-square&logo=pytorch&logoColor=EE4C2C">
   <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-101828?style=flat-square&logo=tensorflow&logoColor=FF6F00">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-101828?style=flat-square&logo=scikitlearn&logoColor=F7931E">
   <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-101828?style=flat-square&logo=opencv&logoColor=5C3EE8">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-101828?style=flat-square&logo=numpy&logoColor=4D77CF">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-101828?style=flat-square&logo=pandas&logoColor=E70488">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-101828?style=flat-square&logo=jupyter&logoColor=F37626">
   <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-101828?style=flat-square&logo=huggingface&logoColor=FFD21E">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-101828?style=flat-square&logo=fastapi&logoColor=009688">
 </p>
+
+<p><sub><strong>PRODUCT &amp; INTERFACES</strong></sub></p>
 <p>
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-101828?style=flat-square&logo=typescript&logoColor=3178C6">
   <img alt="React" src="https://img.shields.io/badge/React-101828?style=flat-square&logo=react&logoColor=61DAFB">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-101828?style=flat-square&logo=vite&logoColor=646CFF">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-101828?style=flat-square&logo=nextdotjs&logoColor=FFFFFF">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-101828?style=flat-square&logo=tailwindcss&logoColor=06B6D4">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-101828?style=flat-square&logo=swift&logoColor=F05138">
+</p>
+
+<p><sub><strong>SYSTEMS &amp; WEB3</strong></sub></p>
+<p>
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-101828?style=flat-square&logo=cplusplus&logoColor=659AD2">
   <img alt=".NET" src="https://img.shields.io/badge/.NET-101828?style=flat-square&logo=dotnet&logoColor=8A2BE2">
   <img alt="Solidity" src="https://img.shields.io/badge/Solidity-101828?style=flat-square&logo=solidity&logoColor=E6E6E6">
