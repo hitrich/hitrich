@@ -1,4 +1,4 @@
-<img alt="Murad Malachiev — AI systems designed to ship" src="./assets/profile-banner.png" width="100%">
+<img alt="Classical figure against a blue sky with the word excellence" src="./assets/profile-banner.png" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/malachiyev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
