@@ -1,0 +1,105 @@
+<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Murad Malachiev</title>
+  <desc id="desc">AI systems, product engineering, and interface design presented as an animated Renaissance celestial manuscript.</desc>
+  <defs>
+    <radialGradient id="field" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 120) rotate(166) scale(540 470)">
+      <stop stop-color="#174A78"/>
+      <stop offset="0.5" stop-color="#0D2A46"/>
+      <stop offset="1" stop-color="#071827"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="48" y1="24" x2="860" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4D991"/>
+      <stop offset="0.45" stop-color="#E2B75E"/>
+      <stop offset="1" stop-color="#A7772F"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(735 130) rotate(90) scale(116)">
+      <stop stop-color="#E2B75E" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#E2B75E" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="900" height="260" rx="12"/>
+    </clipPath>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .sans { font-family: "Segoe UI", Arial, sans-serif; }
+      .mono { font-family: "SFMono-Regular", Consolas, monospace; }
+      .orbit, .orbit-reverse, .reveal, .reveal-late, .pulse, .sweep { transform-box: view-box; }
+      @media (prefers-reduced-motion: no-preference) {
+        .orbit { transform-origin: 735px 130px; animation: orbit 24s linear infinite; }
+        .orbit-reverse { transform-origin: 735px 130px; animation: orbit-reverse 36s linear infinite; }
+        .reveal { animation: reveal 900ms cubic-bezier(.16, 1, .3, 1) both; }
+        .reveal-late { animation: reveal 900ms 280ms cubic-bezier(.16, 1, .3, 1) both; }
+        .pulse { transform-origin: 735px 130px; animation: pulse 3.6s ease-in-out infinite; }
+        .sweep { animation: sweep 7s ease-in-out infinite; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .orbit, .orbit-reverse, .reveal, .reveal-late, .pulse { animation: none !important; opacity: 1 !important; transform: none !important; }
+        .sweep { animation: none !important; opacity: 0 !important; }
+      }
+      @keyframes orbit { to { transform: rotate(360deg); } }
+      @keyframes orbit-reverse { to { transform: rotate(-360deg); } }
+      @keyframes reveal {
+        from { opacity: 0; transform: translateY(14px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: .45; transform: scale(.88); }
+        50% { opacity: 1; transform: scale(1.08); }
+      }
+      @keyframes sweep {
+        0%, 15% { opacity: 0; transform: translateX(-150px); }
+        35% { opacity: .75; }
+        60%, 100% { opacity: 0; transform: translateX(390px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="900" height="260" fill="url(#field)"/>
+    <rect x="18" y="18" width="864" height="224" rx="10" stroke="#E2B75E" stroke-opacity="0.78" stroke-width="1.5"/>
+    <rect x="27" y="27" width="846" height="206" rx="8" stroke="#F4D991" stroke-opacity="0.22"/>
+
+    <path d="M42 72V42H72M42 188V218H72M828 42H858V72M828 218H858V188" stroke="url(#gold)" stroke-width="2"/>
+    <path d="M82 48H360M82 212H360" stroke="#E2B75E" stroke-opacity="0.28"/>
+
+    <g opacity="0.34">
+      <circle cx="580" cy="54" r="1.4" fill="#F4D991"/>
+      <circle cx="640" cy="200" r="1.2" fill="#F4D991"/>
+      <circle cx="838" cy="92" r="1.5" fill="#F4D991"/>
+      <circle cx="805" cy="220" r="1.2" fill="#F4D991"/>
+      <circle cx="690" cy="32" r="1" fill="#F4D991"/>
+    </g>
+
+    <ellipse cx="735" cy="130" rx="150" ry="116" fill="url(#halo)"/>
+    <g class="orbit" stroke="#E2B75E" stroke-opacity="0.58">
+      <ellipse cx="735" cy="130" rx="102" ry="40" transform="rotate(-20 735 130)"/>
+      <circle cx="837" cy="130" r="5" fill="#E2B75E" stroke="none"/>
+      <circle cx="633" cy="130" r="2.5" fill="#F4D991" stroke="none"/>
+    </g>
+    <g class="orbit-reverse" stroke="#F4D991" stroke-opacity="0.26">
+      <ellipse cx="735" cy="130" rx="72" ry="112" transform="rotate(30 735 130)"/>
+      <circle cx="735" cy="18" r="3.5" fill="#F4D991" stroke="none"/>
+      <circle cx="735" cy="242" r="2" fill="#E2B75E" stroke="none"/>
+    </g>
+    <circle class="pulse" cx="735" cy="130" r="18" fill="#E2B75E" fill-opacity="0.16" stroke="#F4D991" stroke-width="1.5"/>
+    <circle cx="735" cy="130" r="6" fill="#F4D991"/>
+    <circle cx="735" cy="130" r="15" fill="#E2B75E" fill-opacity="0.12" filter="url(#softGlow)"/>
+
+    <g class="reveal">
+      <text class="serif" x="64" y="92" font-size="48" font-weight="700" letter-spacing="1.2" fill="#F2E8D2">Murad Malachiev</text>
+      <text class="sans" x="66" y="126" font-size="16" font-weight="600" letter-spacing="3.4" fill="#E2B75E">ENGINEER OF INTELLIGENT PRODUCTS</text>
+    </g>
+
+    <g class="reveal-late">
+      <text class="sans" x="66" y="173" font-size="20" fill="#F2E8D2">AI systems / product engineering / interface design</text>
+      <text class="sans" x="66" y="205" font-size="15" fill="#A8B8C7">Turning ambitious ideas into useful, carefully crafted software.</text>
+    </g>
+
+    <rect class="sweep" x="66" y="224" width="130" height="2" fill="url(#gold)"/>
+    <path d="M66 224H550" stroke="#E2B75E" stroke-opacity="0.28"/>
+    <rect width="900" height="260" rx="12" stroke="#2F6EA8" stroke-opacity="0.48"/>
+  </g>
+</svg>

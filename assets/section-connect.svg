@@ -1,0 +1,36 @@
+<svg width="900" height="74" viewBox="0 0 900 74" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Correspondence">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="74" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071827"/><stop offset="1" stop-color="#0D2A46"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E2B75E" stop-opacity="0"/><stop offset="0.5" stop-color="#F4D991"/><stop offset="1" stop-color="#E2B75E" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="line"><rect x="420" y="35" width="418" height="4"/></clipPath>
+    <style>
+      .title { font-family: Georgia, "Times New Roman", serif; }
+      .glint { transform-box: view-box; }
+      @media (prefers-reduced-motion: no-preference) {
+        .glint { animation: sweep 6s 1.6s ease-in-out infinite; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .glint { animation: none !important; opacity: 0 !important; }
+      }
+      @keyframes sweep {
+        0%, 15% { opacity: 0; transform: translateX(-170px); }
+        35% { opacity: 1; }
+        65%, 100% { opacity: 0; transform: translateX(430px); }
+      }
+    </style>
+  </defs>
+  <rect width="900" height="74" rx="12" fill="url(#bg)"/>
+  <rect x="12" y="12" width="876" height="50" rx="9" stroke="#E2B75E" stroke-opacity="0.36"/>
+  <circle cx="42" cy="37" r="12" stroke="#E2B75E" stroke-opacity="0.5"/>
+  <path d="M42 24L46 33L55 37L46 41L42 50L38 41L29 37L38 33Z" stroke="#E2B75E" stroke-opacity="0.72"/>
+  <circle cx="42" cy="37" r="3" fill="#F4D991"/>
+  <text class="title" x="72" y="47" font-size="28" font-weight="700" fill="#F2E8D2">Correspondence</text>
+  <path d="M420 37H838" stroke="#E2B75E" stroke-opacity="0.22"/>
+  <g clip-path="url(#line)"><rect class="glint" x="420" y="35.5" width="160" height="3" fill="url(#glint)"/></g>
+  <path d="M852 26L863 37L852 48L841 37Z" stroke="#E2B75E" stroke-opacity="0.58"/>
+  <rect width="900" height="74" rx="12" stroke="#2F6EA8" stroke-opacity="0.45"/>
+</svg>
