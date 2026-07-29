@@ -71,7 +71,7 @@ An original React and TypeScript component library built around polished metal, 
 <img alt="GitHub Activity" src="./assets/section-activity.svg" width="100%">
 
 <div align="center">
-  <img height="185" src="https://streak-stats.demolab.com?user=hitrich&hide_border=true&background=071827&ring=E2B75E&fire=E2B75E&currStreakLabel=E2B75E&sideLabels=F2E8D2&dates=A8B8C7&sideNums=F2E8D2&currStreakNum=F2E8D2" alt="Murad's GitHub contribution streak">
+  <img height="185" src="https://streak-stats.demolab.com/?user=hitrich&hide_border=true&background=071827&ring=E2B75E&fire=E2B75E&currStreakLabel=E2B75E&sideLabels=F2E8D2&dates=A8B8C7&sideNums=F2E8D2&currStreakNum=F2E8D2" alt="Murad's GitHub contribution streak">
 </div>
 
 <br>
