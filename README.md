@@ -1,65 +1,58 @@
-<pre>
-<b>❯</b> man hitrich
+<picture>
+  <source media="(max-width: 959px) and (prefers-reduced-motion: reduce)" srcset="assets/hitrich-small.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hitrich.png">
+  <source media="(max-width: 959px)" srcset="assets/hitrich-small.gif">
+  <img src="assets/hitrich.gif" width="100%" alt="hitrich — an ASCII red panda typing commands for PrefixLint, stateframe and SpecGate">
+</picture>
 
-HITRICH(1)              General Commands Manual               HITRICH(1)
+# Murad Malachiyev
 
-     ██   ██ ██ ████████ ██████  ██  ██████ ██   ██
-     ██   ██ ██    ██    ██   ██ ██ ██      ██   ██
-     ███████ ██    ██    ██████  ██ ██      ███████
-     ██   ██ ██    ██    ██   ██ ██ ██      ██   ██
-     ██   ██ ██    ██    ██   ██ ██  ██████ ██   ██
+I’m a product engineer working on AI agents, from the checks in CI to the Stop button in chat.
 
-<b>NAME</b>
-     <b>hitrich</b> – Murad Malachiyev, product engineer
+## Tools for AI apps
 
-<b>SYNOPSIS</b>
-     <b>hitrich</b> [<b>-adi</b>] <ins>idea</ins> ...
+### <a href="https://github.com/hitrich/prefixlint"><img align="right" width="21%" src="assets/prefixlint.png" alt="">PrefixLint</a>
 
-<b>DESCRIPTION</b>
-     <b>hitrich</b> takes an <ins>idea</ins> from an empty repository to something
-     people install: the agent, the tooling that checks its work, and
-     the interface on top.
+A timestamp before your instructions can break prompt caching. PrefixLint flags the change in CI and suggests a fix.
 
-     <b>-a</b>      Agents that are bounded, verifiable and recoverable.
-             Tools, evals, memory, a human sign-off before writes.
-     <b>-d</b>      Developer tools. Plugins, indexers and runtimes that can
-             prove what they claim.
-     <b>-i</b>      Interfaces. Accessible components with a finish you notice.
+[Try the cache inspector](https://hitrich.github.io/prefixlint/)
 
-<b>FILES</b>
-     <a href="https://github.com/hitrich/chrome-ui">chrome-ui/</a>              React components finished in chrome.     ts
-                             54 accessible components, pure-SVG charts.
-     <a href="https://github.com/hitrich/contextos">contextos/</a>              Shared long-term memory for agents.      js
-                             SQLite, MCP, provenance, zero dependencies.
-     <a href="https://github.com/hitrich/archsync">archsync/</a>               Architecture docs that cite the code.    ts
-                             TS compiler ASTs, a SHA-256 hash per edge.
-     <a href="https://github.com/hitrich/polymarket-watch-rust">polymarket-watch-rust/</a>  Fail-closed trading runtime.             rs
-                             Fixed-point accounting, BLAKE3 journal.
-     <a href="https://github.com/hitrich/productlab">productlab/</a>             Product research for coding agents.      sh
-                             Claude Code plugin, nine gated stages.
-     <a href="https://github.com/hitrich/conceptbench">conceptbench/</a>           Evidence for product decisions.          py
-                             Django, Postgres, Wilson intervals.
-     <a href="https://github.com/hitrich/engineering-reliable-ai-agents/releases/latest/download/engineering-reliable-ai-agents.pdf">engineering-reliable-ai-agents.pdf</a>                              pdf
-                             447-page book on agents that are bounded,
-                             verifiable and recoverable. Free to read.
+### <a href="https://github.com/hitrich/stateframe"><img align="right" width="21%" src="assets/stateframe.png" alt="">stateframe</a>
 
-<b>ENVIRONMENT</b>
-     Mostly TypeScript, Python and Rust. C++, Go and Swift when the
-     problem asks for them.
+This React library smooths out bursts of text. Press **Stop** and it drops late tokens before they can spill into your next reply.
 
-<b>HISTORY</b>
-     <b>hitrich</b> first appeared in 2016, shipping iOS apps in Objective-C.
-     Later versions added blockchain infrastructure on Avalanche (2020)
-     and computer vision in C++ (2021). Seven open-source releases
-     since July 2026.
+[Try the streaming demo](https://hitrich.github.io/stateframe/)
 
-<b>AUTHORS</b>
-     Murad Malachiyev. Building AI products or developer tools that
-     have to hold up in production? <a href="https://x.com/malachiyev">x</a> · <a href="https://www.linkedin.com/in/malachiyev/">linkedin</a> · <a href="https://huggingface.co/LoreanX">huggingface</a>
+### <a href="https://github.com/hitrich/specgate"><img align="right" width="21%" src="assets/specgate.png" alt="">SpecGate</a>
 
-<b>BUGS</b>
-     Every project documents its own limits. Read those first.
+SpecGate checks pull requests against the spec, flags weakened assertions and runs the original tests in a sandbox.
 
-hitrich                    December 17, 2026                  HITRICH(1)
-<mark> Manual page hitrich(1) line 63/63 (END) </mark>
-</pre>
+[Run the review demo](https://github.com/hitrich/specgate#quickstart)
+
+## More open source
+
+**[ContextOS](https://github.com/hitrich/contextos)** gives coding agents a shared SQLite memory with a source for every entry.
+
+**[ArchSync](https://github.com/hitrich/archsync)** links dependencies on an architecture map to their exact source lines.
+
+**[Chrome UI](https://github.com/hitrich/chrome-ui)** includes 54 accessible React components and 12 SVG charts.
+
+**[ProductLab](https://github.com/hitrich/productlab)** guides coding agents through competitor research and user feedback.
+
+**[ConceptBench](https://github.com/hitrich/conceptbench)** combines user feedback and experiment results in a decision brief.
+
+## My book
+
+<a href="https://github.com/hitrich/engineering-reliable-ai-agents"><img align="right" width="21%" src="assets/reading.png" alt="A red panda reading Engineering Reliable AI Agents"></a>
+
+**[Engineering Reliable AI Agents](https://github.com/hitrich/engineering-reliable-ai-agents)** follows one support agent from prototype to production. Across 447 pages, I show when to ask for human approval and how to recover when a tool fails.
+
+[Read online](https://github.com/hitrich/engineering-reliable-ai-agents/blob/main/engineering-reliable-ai-agents.md) · [Download the free PDF](https://github.com/hitrich/engineering-reliable-ai-agents/releases/latest/download/engineering-reliable-ai-agents.pdf)
+
+<br clear="right">
+
+## About me
+
+I started shipping iOS apps in Objective-C in 2016. Later I worked on Avalanche infrastructure and computer vision in C++. Today I mostly write TypeScript, Python and Rust.
+
+[LinkedIn](https://www.linkedin.com/in/malachiyev/) · [X](https://x.com/malachiyev) · [Hugging Face](https://huggingface.co/LoreanX)
