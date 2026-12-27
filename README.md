@@ -11,19 +11,19 @@ I’m a product engineer working on AI agents, from the checks in CI to the Stop
 
 ## Tools for AI apps
 
-### <a href="https://github.com/hitrich/prefixlint"><img align="right" width="21%" src="assets/prefixlint.png" alt="">PrefixLint</a>
+### <a href="https://github.com/hitrich/prefixlint"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/prefixlint.png"><img align="right" width="21%" src="assets/prefixlint.gif" alt=""></picture>PrefixLint</a>
 
 A timestamp before your instructions can break prompt caching. PrefixLint flags the change in CI and suggests a fix.
 
 [Try the cache inspector](https://hitrich.github.io/prefixlint/)
 
-### <a href="https://github.com/hitrich/stateframe"><img align="right" width="21%" src="assets/stateframe.png" alt="">stateframe</a>
+### <a href="https://github.com/hitrich/stateframe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stateframe.png"><img align="right" width="21%" src="assets/stateframe.gif" alt=""></picture>stateframe</a>
 
 This React library smooths out bursts of text. Press **Stop** and it drops late tokens before they can spill into your next reply.
 
 [Try the streaming demo](https://hitrich.github.io/stateframe/)
 
-### <a href="https://github.com/hitrich/specgate"><img align="right" width="21%" src="assets/specgate.png" alt="">SpecGate</a>
+### <a href="https://github.com/hitrich/specgate"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/specgate.png"><img align="right" width="21%" src="assets/specgate.gif" alt=""></picture>SpecGate</a>
 
 SpecGate checks pull requests against the spec, flags weakened assertions and runs the original tests in a sandbox.
 
@@ -43,7 +43,7 @@ SpecGate checks pull requests against the spec, flags weakened assertions and ru
 
 ## My book
 
-<a href="https://github.com/hitrich/engineering-reliable-ai-agents"><img align="right" width="21%" src="assets/reading.png" alt="A red panda reading Engineering Reliable AI Agents"></a>
+<a href="https://github.com/hitrich/engineering-reliable-ai-agents"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/reading.png"><img align="right" width="21%" src="assets/reading.gif" alt="A red panda reading Engineering Reliable AI Agents"></picture></a>
 
 **[Engineering Reliable AI Agents](https://github.com/hitrich/engineering-reliable-ai-agents)** follows one support agent from prototype to production. Across 447 pages, I show when to ask for human approval and how to recover when a tool fails.
 
