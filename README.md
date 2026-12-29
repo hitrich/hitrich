@@ -1,58 +1,35 @@
 <picture>
-  <source media="(max-width: 959px) and (prefers-reduced-motion: reduce)" srcset="assets/hitrich-small.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hitrich.png">
-  <source media="(max-width: 959px)" srcset="assets/hitrich-small.gif">
-  <img src="assets/hitrich.gif" width="100%" alt="hitrich — an ASCII red panda typing commands for PrefixLint, stateframe and SpecGate">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/signature-still.svg">
+  <img width="100%" src="assets/signature.svg" alt="hitrich. A coder and a flower dot the i’s. A sprout peeks over the c and waves.">
 </picture>
 
 # Murad Malachiyev
 
-I’m a product engineer working on AI agents, from the checks in CI to the Stop button in chat.
+I’m a product engineer working on AI agents, developer tools and React interfaces.
 
-## Tools for AI apps
+[LinkedIn](https://www.linkedin.com/in/malachiyev/) &nbsp; · &nbsp; [X](https://x.com/malachiyev) &nbsp; · &nbsp; [Hugging Face](https://huggingface.co/LoreanX)
 
-### <a href="https://github.com/hitrich/prefixlint"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/prefixlint.png"><img align="right" width="21%" src="assets/prefixlint.gif" alt=""></picture>PrefixLint</a>
+## Projects and writing
 
-A timestamp before your instructions can break prompt caching. PrefixLint flags the change in CI and suggests a fix.
+<a href="https://github.com/hitrich/prefixlint"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hat-still.svg"><img align="left" width="64" src="assets/hat.svg" alt="Open PrefixLint"></picture></a>**[PrefixLint](https://github.com/hitrich/prefixlint)**<br>Catch prompt cache misses.<br>[Inspect a prompt](https://hitrich.github.io/prefixlint/)
 
-[Try the cache inspector](https://hitrich.github.io/prefixlint/)
+<a href="https://github.com/hitrich/stateframe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/petal-still.svg"><img align="left" width="64" src="assets/petal.svg" alt="Open stateframe"></picture></a>**[stateframe](https://github.com/hitrich/stateframe)**<br>Control streaming text in React.<br>[Try the live demo](https://hitrich.github.io/stateframe/)
 
-### <a href="https://github.com/hitrich/stateframe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stateframe.png"><img align="right" width="21%" src="assets/stateframe.gif" alt=""></picture>stateframe</a>
+<a href="https://github.com/hitrich/specgate"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cache-still.svg"><img align="left" width="64" src="assets/cache.svg" alt="Open SpecGate"></picture></a>**[SpecGate](https://github.com/hitrich/specgate)**<br>Spot weakened tests in a PR.<br>[Review an example](https://github.com/hitrich/specgate#quickstart)
 
-This React library smooths out bursts of text. Press **Stop** and it drops late tokens before they can spill into your next reply.
-
-[Try the streaming demo](https://hitrich.github.io/stateframe/)
-
-### <a href="https://github.com/hitrich/specgate"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/specgate.png"><img align="right" width="21%" src="assets/specgate.gif" alt=""></picture>SpecGate</a>
-
-SpecGate checks pull requests against the spec, flags weakened assertions and runs the original tests in a sandbox.
-
-[Run the review demo](https://github.com/hitrich/specgate#quickstart)
+<a href="https://github.com/hitrich/engineering-reliable-ai-agents"><picture><source media="(max-width: 374px) and (prefers-reduced-motion: reduce)" srcset="assets/reader-narrow-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/reader-still.svg"><source media="(max-width: 374px)" srcset="assets/reader-narrow.svg"><img align="left" width="64" src="assets/reader.svg" alt="Open the book"></picture></a>**[Engineering Reliable AI Agents](https://github.com/hitrich/engineering-reliable-ai-agents)**<br>Build a reliable support agent.<br>[Read online](https://github.com/hitrich/engineering-reliable-ai-agents/blob/main/engineering-reliable-ai-agents.md) · [Free PDF](https://github.com/hitrich/engineering-reliable-ai-agents/releases/latest/download/engineering-reliable-ai-agents.pdf)
 
 ## More open source
 
-**[ContextOS](https://github.com/hitrich/contextos)** gives coding agents a shared SQLite memory with a source for every entry.
+**Agent tools** &nbsp; [ContextOS](https://github.com/hitrich/contextos) gives agents shared memory. [ArchSync](https://github.com/hitrich/archsync) links dependencies to source lines.
 
-**[ArchSync](https://github.com/hitrich/archsync)** links dependencies on an architecture map to their exact source lines.
+**Research** &nbsp; [ProductLab](https://github.com/hitrich/productlab) guides competitor research. [ConceptBench](https://github.com/hitrich/conceptbench) connects feedback with experiments.
 
-**[Chrome UI](https://github.com/hitrich/chrome-ui)** includes 54 accessible React components and 12 SVG charts.
+**Interfaces** &nbsp; [Chrome UI](https://github.com/hitrich/chrome-ui) includes 54 accessible React components and 12 SVG charts.
 
-**[ProductLab](https://github.com/hitrich/productlab)** guides coding agents through competitor research and user feedback.
+<details>
+<summary><strong>My engineering background</strong></summary>
 
-**[ConceptBench](https://github.com/hitrich/conceptbench)** combines user feedback and experiment results in a decision brief.
+I shipped my first iOS apps in Objective-C in 2016. I’ve since worked on Avalanche infrastructure and computer vision in C++. Today I mostly write TypeScript, Python and Rust.
 
-## My book
-
-<a href="https://github.com/hitrich/engineering-reliable-ai-agents"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/reading.png"><img align="right" width="21%" src="assets/reading.gif" alt="A red panda reading Engineering Reliable AI Agents"></picture></a>
-
-**[Engineering Reliable AI Agents](https://github.com/hitrich/engineering-reliable-ai-agents)** follows one support agent from prototype to production. Across 447 pages, I show when to ask for human approval and how to recover when a tool fails.
-
-[Read online](https://github.com/hitrich/engineering-reliable-ai-agents/blob/main/engineering-reliable-ai-agents.md) · [Download the free PDF](https://github.com/hitrich/engineering-reliable-ai-agents/releases/latest/download/engineering-reliable-ai-agents.pdf)
-
-<br clear="right">
-
-## About me
-
-I started shipping iOS apps in Objective-C in 2016. Later I worked on Avalanche infrastructure and computer vision in C++. Today I mostly write TypeScript, Python and Rust.
-
-[LinkedIn](https://www.linkedin.com/in/malachiyev/) · [X](https://x.com/malachiyev) · [Hugging Face](https://huggingface.co/LoreanX)
+</details>
