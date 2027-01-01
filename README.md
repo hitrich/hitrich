@@ -9,6 +9,12 @@ I’m a product engineer working on AI agents, developer tools and React interfa
 
 [LinkedIn](https://www.linkedin.com/in/malachiyev/) &nbsp; · &nbsp; [X](https://x.com/malachiyev) &nbsp; · &nbsp; [Hugging Face](https://huggingface.co/LoreanX)
 
+## Featured project
+
+<a href="https://github.com/hitrich/prodspan"><picture><source media="(max-width: 959px) and (prefers-reduced-motion: reduce)" srcset="assets/prodspan-radar-small-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/prodspan-radar-still.svg"><source media="(max-width: 959px)" srcset="assets/prodspan-radar-small.svg"><img width="100%" src="assets/prodspan-radar.svg" alt="ProdSpan. What should you build next? See an example from Idea Radar."></picture></a>
+
+**[ProdSpan](https://github.com/hitrich/prodspan)** helps you rank ideas from customer feedback and check results after launch. &nbsp; [Watch&nbsp;the&nbsp;31‑second&nbsp;film](https://hitrich.github.io/prodspan/)
+
 ## Projects and writing
 
 <a href="https://github.com/hitrich/prefixlint"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hat-still.svg"><img align="left" width="64" src="assets/hat.svg" alt="Open PrefixLint"></picture></a>**[PrefixLint](https://github.com/hitrich/prefixlint)**<br>Catch prompt cache misses.<br>[Inspect a prompt](https://hitrich.github.io/prefixlint/)
